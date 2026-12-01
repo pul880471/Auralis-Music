@@ -34,7 +34,7 @@ Most Android music players send audio through Android's system mixer, which resa
 
 No coding required!
 
-1. Open the **[Releases](../../releases)** page and download the latest `Auralis-v1.3.0-debug.apk` (Universal APK — works on almost all modern Android 13–15 phones).
+1. Open the **[Releases](../../releases)** page and download the latest `Auralis-v1.3.0-release.apk` (Universal APK — works on almost all modern Android 13–15 phones).
 2. Install the APK on your phone.
 3. Open **Auralis** → tap **Add Folder** and select the folder where your `.flac` files live.
 4. Plug in your USB-C DAC and tap **Allow** on the USB permission prompt. Done!
@@ -85,8 +85,8 @@ Want to compile Auralis yourself? Follow these 3 quick steps:
 
 ### 2. Clone & Build APK
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO>.git
-cd <YOUR_REPO>
+git clone https://github.com/pul880471/Auralis-Music.git
+cd Auralis-Music
 ./gradlew testDebugUnitTest assembleDebug
 ```
 > Gradle automatically compiles the Rust core for all 3 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`), builds the C++17 NDK + Oboe bridge, runs tests, and outputs the APK to `app/build/outputs/apk/debug/app-debug.apk`.
