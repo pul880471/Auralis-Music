@@ -1,0 +1,37 @@
+# Local SDK & machine-specific config
+local.properties
+
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+**/build/
+
+# Rust compiled targets & generated Android staticlibs
+crates/hires-audio-core/target/
+app/src/main/jniLibs/
+
+# Built APKs & test binaries (upload APKs via GitHub Releases instead!)
+dist/
+*.apk
+*.aab
+*.ap_
+*.exe
+*.so
+*.a
+*.o
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+captures/
+.externalNativeBuild/
+
+# Keep Gradle Wrapper intact
+!gradle/wrapper/gradle-wrapper.jar

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Auralis Prism 'A' left & right arms (sapphire-to-cyan metallic gradient) -->
+    <path android:pathData="M54,27 L33.5,77 L41.8,77 L54,46.5 L66.2,77 L74.5,77 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="34"
+                android:startY="27"
+                android:endX="74"
+                android:endY="77">
+                <item android:offset="0.0" android:color="#64B5FF" />
+                <item android:offset="0.52" android:color="#3E8BFF" />
+                <item android:offset="1.0" android:color="#1F5FE0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Hi-Res Lossless Golden Acoustic Pulse Crossbar (3 precision waveform bars) -->
+    <path android:pathData="M43.5,58.5 L47.5,58.5 L47.5,69.5 L43.5,69.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="43"
+                android:startY="58"
+                android:endX="48"
+                android:endY="70">
+                <item android:offset="0.0" android:color="#FFE28A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M51.8,52.5 L56.2,52.5 L56.2,73.5 L51.8,73.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="52"
+                android:startY="52"
+                android:endX="56"
+                android:endY="74">
+                <item android:offset="0.0" android:color="#FFF0B8" />
+                <item android:offset="1.0" android:color="#FFC857" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M60.5,58.5 L64.5,58.5 L64.5,69.5 L60.5,69.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="60"
+                android:startY="58"
+                android:endX="65"
+                android:endY="70">
+                <item android:offset="0.0" android:color="#FFE28A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Apex golden diamond resonance dot -->
+    <path
+        android:pathData="M54,21.5 L57.2,24.7 L54,27.9 L50.8,24.7 Z"
+        android:fillColor="#FFD466" />
+</vector>

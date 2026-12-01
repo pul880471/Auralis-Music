@@ -1,0 +1,2 @@
+-keep class dev.pul.hiresplayer.audio.NativeAudioBridge { *; }
+-keep class dev.pul.hiresplayer.model.** { *; }

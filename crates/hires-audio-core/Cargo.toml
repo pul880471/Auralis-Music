@@ -1,0 +1,21 @@
+[package]
+name = "hires-audio-core"
+version = "1.0.0"
+edition = "2021"
+description = "Bit-perfect 16/24-bit FLAC decoder, lock-free SPSC ring buffer, PEQ DSP, and FiiO JA11 HID protocol core for dev.pul.hiresplayer"
+
+[lib]
+name = "hires_audio_core"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+claxon = "0.4.3"
+rtrb = "0.3.2"
+thiserror = "2.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

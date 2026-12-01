@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FiiO JA11 / JCally JM12 (VID 0x2972 = 10610, PID 0x0102 = 258 UAC2 / 0x0101 = 257 UAC1) -->
+    <usb-device vendor-id="10610" product-id="258" />
+    <usb-device vendor-id="10610" product-id="257" />
+
+    <!-- KTMicro KT02H20 USB DAC Family (VID 0x31B2 = 12722 / 0x22E8 = 8936) -->
+    <usb-device vendor-id="12722" />
+    <usb-device vendor-id="8936" />
+
+    <!-- Generic USB Audio Class (UAC1/UAC2: interface class 1 = Audio) -->
+    <usb-device class="1" />
+</resources>
