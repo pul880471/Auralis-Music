@@ -10,11 +10,9 @@
 [![Rust](https://img.shields.io/badge/Audio%20Core-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black)](crates/hires-audio-core)
 [![C++17](https://img.shields.io/badge/USB%20Engine-C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](app/src/main/cpp)
 [![Kotlin](https://img.shields.io/badge/UI-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](app/src/main/java/dev/pul/hiresplayer)
-
-*Pure bit-perfect FLAC playback • Direct hardware USB DAC volume • Samsung One UI OLED Dark design*
-
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)
 
+*Pure bit-perfect FLAC playback • Direct hardware USB DAC volume • Samsung One UI OLED Dark design*
 
 </div>
 
