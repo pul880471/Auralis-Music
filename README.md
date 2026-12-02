@@ -51,7 +51,6 @@ Works out of the box with **any standard UAC1 / UAC2 USB Audio DAC**, including:
 | Chipset / Dongle | USB Direct Bit-Perfect | Hardware Volume (UAC / HID) | Hardware PEQ (HID) |
 | :--- | :---: | :---: | :---: |
 | **FiiO JA11 / JCally JM12** (`0x2972`) | ✅ Up to 384 kHz / 32-bit | ✅ UAC + HID (0–60) | ✅ 5-Band + Flash |
-| **KT02H20** (`0x31B2`) | ✅ Up to 384 kHz / 32-bit | ✅ UAC Feature Unit | — (Local PEQ) |
 | **CX31993 / Realtek ALC5686 & ALC4050** | ✅ Up to 384 kHz / 32-bit | ✅ UAC Feature Unit | — (Local PEQ) |
 | **Cirrus Logic CS43131 / ESS ES9281** | ✅ Up to 384 kHz / 32-bit | ✅ UAC Feature Unit | — (Local PEQ) |
 | **Apple USB-C Dongle & Generic UAC1/2** | ✅ Native Rate | ✅ UAC Feature Unit | — (Local PEQ) |
