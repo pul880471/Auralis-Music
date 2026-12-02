@@ -13,6 +13,9 @@
 
 *Pure bit-perfect FLAC playback • Direct hardware USB DAC volume • Samsung One UI OLED Dark design*
 
+![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)
+
+
 </div>
 
 ---
