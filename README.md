@@ -4,7 +4,7 @@
 
 **Lossless Hi-Res FLAC Music Player for Android with Universal Direct USB DAC Bypass**
 
-[![Version](https://img.shields.io/badge/Version-v1.3.0-emerald?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/Version-v1.3.1-emerald?style=for-the-badge)](../../releases)
 [![Android](https://img.shields.io/badge/Android-13%2B%20(API%2033--35)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
 [![ABI](https://img.shields.io/badge/ABI-arm64%20%7C%20armv7%20%7C%20x86__64-blueviolet?style=for-the-badge)](#installation-for-users)
 [![Rust](https://img.shields.io/badge/Audio%20Core-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black)](crates/hires-audio-core)
